@@ -52,6 +52,8 @@ Releases
 .. toctree::
    :titlesonly:
 
+   /release-notes/4-13-7.rst
+   /release-notes/4-13-6.rst
    /release-notes/4-13-5.rst
    /release-notes/4-13-4.rst
    /release-notes/4-13-3.rst
@@ -60,8 +62,6 @@ Releases
    /release-notes/4-13-0.rst
    /release-notes/4-12-5.rst
    /release-notes/4-12-4.rst
-   /release-notes/4-12-3.rst
-   /release-notes/4-12-2.rst
 
 Getting involved
 ----------------
